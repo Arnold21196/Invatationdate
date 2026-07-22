@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A cute date invitation for someone special.">
+  <title>A Little Date?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"><span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✧</span><span class="sparkle sparkle-three">✦</span><span class="heart heart-one">♡</span><span class="heart heart-two">♥</span><span class="heart heart-three">♡</span></div>
+  <main class="invitation">
+    <p class="tiny-label">A special invitation for</p>
+    <!-- Palitan ang pangalan dito -->
+    <h1 id="recipient-name">Angel Maloon</h1>
+    <p class="intro">I have a tiny question<br>with a big amount of kilig.</p>
+    <div class="envelope-wrap" aria-hidden="true"><div class="envelope"><div class="envelope-letter">♡</div></div></div>
+    <section class="question-card" aria-labelledby="question-title">
+      <span class="question-number">01 / 01</span>
+      <p class="date-label">Save the date</p>
+      <!-- Palitan ang date, time, at place dito -->
+      <h2 id="question-title">Will you go on a date with me?</h2>
+      <div class="date-details">
+        <div><span class="detail-icon">◷</span><strong>Saturday, August 16</strong><small>6:00 PM onwards</small></div>
+        <div><span class="detail-icon">♡</span><strong>A cozy little dinner</strong><small>Somewhere we both love</small></div>
+      </div>
+      <div class="buttons"><button class="yes-button" id="yes-button" type="button">Yes, of course! <span>♡</span></button><button class="no-button" id="no-button" type="button">Maybe next time</button></div>
+      <p class="hint" id="hint">P.S. I promise good food and better company.</p>
+    </section>
+    <p class="signature">made with a little courage <span>♥</span></p>
+  </main>
+  <div class="success-modal" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="success-title" hidden>
+    <div class="modal-card"><button class="close-modal" id="close-modal" type="button" aria-label="Close">×</button><div class="big-heart">♥</div><p class="tiny-label">Best answer ever</p><h2 id="success-title">It's a date!</h2><p>Okay, this just made my whole week. See you there, <span id="modal-name">love</span>.</p><button class="yes-button" id="again-button" type="button">Awww, cute! <span>♡</span></button></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
